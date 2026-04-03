@@ -10,6 +10,8 @@ import { useVoiceCommands } from './hooks/useVoiceCommands';
 // Components
 import EyeCursor from './components/EyeCursor';
 
+import CameraPreview from './components/CameraPreview';
+
 // Pages
 import Welcome from './pages/Welcome';
 import FaceAuth from './pages/FaceAuth';
@@ -50,6 +52,7 @@ function AppContent() {
       </div>
 
       <EyeCursor position={cursorPos} isClicking={blinkEvent?.pattern === "double_blink"} />
+      <CameraPreview />
 
       <AnimatePresence mode='wait'>
         <Routes>

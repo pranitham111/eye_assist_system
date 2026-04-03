@@ -31,12 +31,12 @@ const FocusGrid = ({ directionEvent, blinkEvent, onActionSelect, speak }) => {
   const [focusedIndex, setFocusedIndex] = useState(0);
 
   const gridItems = [
-    { id: 'water', label: 'Water', icon: '💧', colorClass: 'bg-blue-500' },
-    { id: 'food', label: 'Food', icon: '🍽️', colorClass: 'bg-yellow-600' },
-    { id: 'help', label: 'Help', icon: '🚨', colorClass: 'bg-brand-danger' },
-    { id: 'yes', label: 'Yes', icon: '✅', colorClass: 'bg-brand-accent' },
-    { id: 'no', label: 'No', icon: '❌', colorClass: 'bg-red-800' },
-    { id: 'pain', label: 'Pain', icon: '❤️‍🩹', colorClass: 'bg-purple-600' },
+    { id: 'youtube', label: 'YouTube', icon: '▶️', colorClass: 'bg-red-600' },
+    { id: 'music', label: 'Music', icon: '🎵', colorClass: 'bg-green-600' },
+    { id: 'help', label: 'Emergency Help', icon: '🚨', colorClass: 'bg-brand-danger' },
+    { id: 'caretaker', label: 'Call Caretaker', icon: '👩‍⚕️', colorClass: 'bg-blue-600' },
+    { id: 'food', label: 'Food Request', icon: '🍔', colorClass: 'bg-yellow-600' },
+    { id: 'keyboard', label: 'Eye Keyboard', icon: '⌨️', colorClass: 'bg-purple-600' },
   ];
 
   // Handle Voice and External Keyboard fallback
