@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+opencv-contrib-python
+mediapipe
+pyttsx3
+SpeechRecognition
+pydantic
+python-multipart
+websockets

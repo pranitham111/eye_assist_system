@@ -1,0 +1,10 @@
+opencv-python
+mediapipe
+numpy
+flask
+flask-cors
+SpeechRecognition
+pyttsx3
+PyAudio
+youtube-search-python
+bcrypt
